@@ -2,6 +2,8 @@
 
 A deep learning web app that identifies 13 bird varieties from a photo. A Convolutional Neural Network (CNN) built with TensorFlow/Keras was trained on a dataset of 2,106 images (80% train, 20% test) and reached about 77% test accuracy.
 
+## Live Demo
+[Open the Bird Variety Prediction app](https://bird-variety-prediction-using-cnn-im9srsqbpfpk3gwq776d4z.streamlit.app/)
 ## Features
 - Upload a JPG or PNG bird photo
 - See the predicted variety and the model's confidence
